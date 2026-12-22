@@ -1,6 +1,6 @@
 # Clinic Management System
 
-A desktop app for running a small clinic, with separate dashboards for admins, doctors and patients. Built by Zayad Al Mousa and Hamoud Alroqi as a second-year database course project.
+A desktop app for running a small clinic, with separate dashboards for admins, doctors, and patients. I built this with a teammate as a second-year database course project.
 
 ## Features
 - Admins add doctors, delete users, reset passwords and see clinic totals
