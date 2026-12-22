@@ -12,8 +12,8 @@ A desktop app for running a small clinic, with separate dashboards for admins, d
 Python, Tkinter, tkcalendar, MySQL, PyMySQL, FPDF
 
 ## Run it
-1. Start a local MySQL or MariaDB server.
-2. Create the database: `mysql -u root -p < schema.sql`
+1. Start a local MySQL or MariaDB server (XAMPP is an easy option).
+2. Import `schema.sql` using phpMyAdmin or MySQL Workbench, or run `mysql -u root -p < schema.sql`.
 3. Install packages: `pip install -r requirements.txt`
 4. Set your database password in `db_config.py` if you have one.
 5. Start the app: `python login.py`
